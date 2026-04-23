@@ -6,9 +6,15 @@ __pycache__/
 # Dataset (yükleme!!)
 data/
 
-# Outputs
-outputs/
+# ignore everything
+outputs/*
 
+# BUT allow selected images
+!outputs/plots/
+!outputs/plots/*.png
+
+# still ignore models
+outputs/models/
 # OS
 .DS_Store
 Thumbs.db
